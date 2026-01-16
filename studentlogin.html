@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Student Login - Disha Computer Institute</title>
+    <style>
+        body {
+            background: url("two.jpeg");
+            background-size: cover;
+           
+            background-position: center center;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+    }
+        .main {
+            align-items: center;
+            border: 5px;
+            border-radius: 4px;
+            background: url(one.png);
+            border-radius: 30px;
+            padding: 40px 35px;
+            box-shadow: 10px 10px 8px 25px rgba(0, 0, 0, 0.2);
+            width: 380px;
+            height: 350px;
+            text-align: center;
+        }
+        h1 {
+            color: aliceblue;
+        }
+        form{
+            
+            justify-content: center;
+            
+        }
+        .input {
+            align-content: center;
+        }
+
+        .in input[type="text"],
+        .in input[type="password"]{
+            width:90%;
+            padding: 8px;
+            margin: 10px 10px 10px 10px;
+            border-radius: 10px;
+
+        }
+        .box{
+            color: aliceblue;
+            padding: 5px;
+        }
+        .btn{
+            width: 100%;
+            background: linear-gradient(135deg, rgb(198, 40, 66), red);
+            color: white;
+            padding: 12px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+        .btn:hover{
+            background: green;
+            
+        }
+        .image {
+            width:2px;
+            height:5px;
+            border-radius: 50%;
+        }
+
+    </style>
+</head>
+<body>
+    
+    <div class="main">
+        
+        <h1>Student Login</h1>
+        <form>
+            <div class="in">
+            <input type="text" placeholder="Your Email Address"> <br><br>
+            <input type="password" placeholder="Your Password"> <br><br>
+            </div>
+            <div class="box">
+            <input type="checkbox"> Agree With 
+            <a href="#">Terms & Conditons</a></div> <br>
+            <button type="submit" class="btn">Login</button>
+        </form>
+    </div> 
+</body>
+</html>
